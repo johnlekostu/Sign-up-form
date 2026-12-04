@@ -1,1 +1,14 @@
+.container {
+  display: flex;
+  height: 100vh;
+}
+.sidebar {
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+}
+.form-section {
+  flex: 1;
+  padding: 2rem;
+}
 
